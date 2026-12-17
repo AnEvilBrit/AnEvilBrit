@@ -34,11 +34,7 @@ Objective-C     3.06 MiB ░░░░░░░░░░░░░░░░░░�
   <!--START_SECTION:waka-->
 
 ```txt
-Markdown      2 mins                ████████████▓░░░░░░░░░░░░   50.82 %
-C++           1 min                 ███████▓░░░░░░░░░░░░░░░░░   30.00 %
-C#            0 secs                ██▒░░░░░░░░░░░░░░░░░░░░░░   09.53 %
-Objective-C   0 secs                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.72 %
-C/C           0 secs                █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
